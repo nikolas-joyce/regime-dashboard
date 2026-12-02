@@ -2,14 +2,14 @@
   "as_of": "2026-05-22",
   "data_source": "yfinance",
   "market_regime": "bull_lo",
-  "posterior": 0.919944634299277,
+  "posterior": 0.9199394022086631,
   "hmm_diagnostics": {
     "n_refit": 70,
     "n_below_z_thresh": 70,
-    "median_z_separation": 0.8775441670265678
+    "median_z_separation": 0.8775342569254501
   },
-  "drift_p_up_latest": 0.5407547379727041,
-  "curve_beta_latest": 0.00048023064483413287,
+  "drift_p_up_latest": 0.5407548228392989,
+  "curve_beta_latest": 0.0004802331676215365,
   "recommendation": {
     "structure": "bull_call_debit_spread",
     "legs": [
@@ -29,8 +29,8 @@
     "AAPL": {
       "as_of": "2026-05-22",
       "cell": "bull_lo",
-      "rs_z_short": 1.2243547074703642,
-      "rs_z_long": 0.5423835261271844,
+      "rs_z_short": 1.2243545119351644,
+      "rs_z_long": 0.5423833840864691,
       "recommendation": {
         "structure": "bull_call_debit_spread",
         "legs": [
@@ -50,8 +50,8 @@
     "MSFT": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.3413415782404013,
-      "rs_z_long": 0.3964463020939806,
+      "rs_z_short": -0.3413416465107097,
+      "rs_z_long": 0.39644631887031706,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -71,8 +71,8 @@
     "NVDA": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.04066142322610926,
-      "rs_z_long": -0.42591124974934247,
+      "rs_z_short": -0.040661411383435445,
+      "rs_z_long": -0.4259105422706387,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -92,8 +92,8 @@
     "AMZN": {
       "as_of": "2026-05-22",
       "cell": "bull_lo",
-      "rs_z_short": -0.17953568112164467,
-      "rs_z_long": 2.3164826460969006,
+      "rs_z_short": -0.17953568396760378,
+      "rs_z_long": 2.3164826630090367,
       "recommendation": {
         "structure": "bull_call_debit_spread",
         "legs": [
@@ -113,8 +113,8 @@
     "GOOGL": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": 0.28583853992158603,
-      "rs_z_long": -0.07513316012427451,
+      "rs_z_short": 0.285838571118096,
+      "rs_z_long": -0.07513396723194819,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -134,8 +134,8 @@
     "META": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -1.4690752584442885,
-      "rs_z_long": -0.7694859978202871,
+      "rs_z_short": -1.4690767189528358,
+      "rs_z_long": -0.7694876707217077,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -144,8 +144,8 @@
     "JPM": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.6051240677472651,
-      "rs_z_long": -1.2354107171502242,
+      "rs_z_short": -1.6051242413439963,
+      "rs_z_long": -1.235410730619526,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -165,8 +165,8 @@
     "BAC": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -1.261858364028399,
-      "rs_z_long": -1.281948981231641,
+      "rs_z_short": -1.2618569692462709,
+      "rs_z_long": -1.2819476834239714,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -175,8 +175,8 @@
     "XOM": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.3072021203968793,
-      "rs_z_long": -0.6856641975415899,
+      "rs_z_short": -0.3072032993156171,
+      "rs_z_long": -0.6856648725335186,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -196,8 +196,8 @@
     "CVX": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.3752468441841861,
-      "rs_z_long": -0.5053995790938028,
+      "rs_z_short": -0.3752469015242409,
+      "rs_z_long": -0.5053989953596,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -217,8 +217,8 @@
     "UNH": {
       "as_of": "2026-05-22",
       "cell": "bull_lo",
-      "rs_z_short": 0.400587322951171,
-      "rs_z_long": 1.3343342094579962,
+      "rs_z_short": 0.40058615569604483,
+      "rs_z_long": 1.3343339046180644,
       "recommendation": {
         "structure": "bull_call_debit_spread",
         "legs": [
@@ -238,8 +238,8 @@
     "JNJ": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.6827416190091843,
-      "rs_z_long": -1.6612021580411682,
+      "rs_z_short": -0.6827406964546082,
+      "rs_z_long": -1.6612014261858465,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -259,8 +259,8 @@
     "V": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 1.1413245022525935,
-      "rs_z_long": 1.2174405923910059,
+      "rs_z_short": 1.1413208095544105,
+      "rs_z_long": 1.2174385098962581,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -275,8 +275,8 @@
     "MA": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.6690651444419189,
-      "rs_z_long": -0.2703339170750225,
+      "rs_z_short": -0.6690663757029899,
+      "rs_z_long": -0.27033275642010496,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -296,8 +296,8 @@
     "PG": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.4490180620254912,
-      "rs_z_long": -1.6043543020100648,
+      "rs_z_short": -0.44901807427449075,
+      "rs_z_long": -1.6043544983168152,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -317,8 +317,8 @@
     "KO": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": 0.4638226687618688,
-      "rs_z_long": -0.4931986903879461,
+      "rs_z_short": 0.46382420687071024,
+      "rs_z_long": -0.4931994287700862,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -338,8 +338,8 @@
     "HD": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.5803225037162583,
-      "rs_z_long": -2.097372217297123,
+      "rs_z_short": -1.580322365147455,
+      "rs_z_long": -2.097373072516498,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -359,8 +359,8 @@
     "DIS": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.7394544328951035,
-      "rs_z_long": -0.6234870464900841,
+      "rs_z_short": -0.7394543940896664,
+      "rs_z_long": -0.6234871003179272,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -380,8 +380,8 @@
     "CSCO": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 3.750663655792125,
-      "rs_z_long": 3.9079170586595735,
+      "rs_z_short": 3.7506643726198177,
+      "rs_z_long": 3.9079177066751254,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -396,8 +396,8 @@
     "WMT": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -2.7095104945751425,
-      "rs_z_long": -1.7732114908554146,
+      "rs_z_short": -2.7095112764658555,
+      "rs_z_long": -1.7732117748331901,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -417,8 +417,8 @@
     "WFC": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -1.3229921901711834,
-      "rs_z_long": -1.9502938565875567,
+      "rs_z_short": -1.322992302228817,
+      "rs_z_long": -1.9502929595881955,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -427,8 +427,8 @@
     "GS": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.08552875709318478,
-      "rs_z_long": -0.5447450958670174,
+      "rs_z_short": -0.08552995726632237,
+      "rs_z_long": -0.5447459567910377,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -448,8 +448,8 @@
     "MS": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.005931669697890575,
-      "rs_z_long": 0.933456874358176,
+      "rs_z_short": -0.005931661457984356,
+      "rs_z_long": 0.9334549291456359,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -458,8 +458,8 @@
     "C": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -1.6544498672587624,
-      "rs_z_long": -0.683467134629779,
+      "rs_z_short": -1.6544500319638042,
+      "rs_z_long": -0.6834672409577409,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -468,8 +468,8 @@
     "SCHW": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.3605370560649412,
-      "rs_z_long": -1.3783683752219356,
+      "rs_z_short": -0.3605370540426576,
+      "rs_z_long": -1.3783686310457242,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -489,8 +489,8 @@
     "LLY": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": 1.0081669873532764,
-      "rs_z_long": -0.37771005220255993,
+      "rs_z_short": 1.008167634018338,
+      "rs_z_long": -0.3777100531935619,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -510,8 +510,8 @@
     "ABBV": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": 0.5390946893425898,
-      "rs_z_long": -1.3048423935450042,
+      "rs_z_short": 0.5390946620492698,
+      "rs_z_long": -1.3048420400435696,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -520,8 +520,8 @@
     "MRK": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": 0.052517998686429784,
-      "rs_z_long": -0.8447679573213438,
+      "rs_z_short": 0.05251799088864047,
+      "rs_z_long": -0.8447679372000219,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -541,8 +541,8 @@
     "PFE": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.9758014867211159,
-      "rs_z_long": -1.3740891978687861,
+      "rs_z_short": -0.975800204790116,
+      "rs_z_long": -1.3740900624520707,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -551,8 +551,8 @@
     "TMO": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.8431984407325396,
-      "rs_z_long": -1.1191095320748403,
+      "rs_z_short": -0.8431983104322266,
+      "rs_z_long": -1.1191100424889844,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -561,8 +561,8 @@
     "CAT": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.9837414621813403,
-      "rs_z_long": -1.3274043547216583,
+      "rs_z_short": -0.9837413842655176,
+      "rs_z_long": -1.327404082759761,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -582,8 +582,8 @@
     "HON": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": 0.4136957570718841,
-      "rs_z_long": -1.0085069613817144,
+      "rs_z_short": 0.4136956875470821,
+      "rs_z_long": -1.0085079875141605,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -603,8 +603,8 @@
     "RTX": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.8897685789369695,
-      "rs_z_long": -2.894243569842469,
+      "rs_z_short": -0.8897685809437136,
+      "rs_z_long": -2.894243684064104,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -613,8 +613,8 @@
     "BA": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.3608073780942918,
-      "rs_z_long": -1.0638549378456084,
+      "rs_z_short": -1.360807271107338,
+      "rs_z_long": -1.063855032821826,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -634,8 +634,8 @@
     "NKE": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.08407815608525614,
-      "rs_z_long": -1.7919485070591799,
+      "rs_z_short": -0.08407877602213543,
+      "rs_z_long": -1.791948489246068,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -644,8 +644,8 @@
     "MCD": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.4413635423211988,
-      "rs_z_long": -2.311249047872471,
+      "rs_z_short": -1.4413613822230031,
+      "rs_z_long": -2.311249195918554,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -665,8 +665,8 @@
     "SBUX": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.1582179286316426,
-      "rs_z_long": 0.24974430487761448,
+      "rs_z_short": -0.15821796396862714,
+      "rs_z_long": 0.24974497348240665,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -686,8 +686,8 @@
     "LOW": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -2.0809004726324822,
-      "rs_z_long": -2.485527066105336,
+      "rs_z_short": -2.0808997764143107,
+      "rs_z_long": -2.4855271581674234,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -707,8 +707,8 @@
     "TGT": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.0983717508367479,
-      "rs_z_long": 0.13411819507586736,
+      "rs_z_short": -1.0983717987803316,
+      "rs_z_long": 0.13411776715711715,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -728,8 +728,8 @@
     "PEP": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -1.1566791336216475,
-      "rs_z_long": -1.6003785438838523,
+      "rs_z_short": -1.1566791803350365,
+      "rs_z_long": -1.6003786317486963,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -749,8 +749,8 @@
     "COST": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.2877372614402326,
-      "rs_z_long": -0.012614130506511742,
+      "rs_z_short": -0.28773721606301556,
+      "rs_z_long": -0.01261412900741892,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -770,8 +770,8 @@
     "ADBE": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 0.4402976727756638,
-      "rs_z_long": 0.8514025909799094,
+      "rs_z_short": 0.4402976655321873,
+      "rs_z_long": 0.8514025329121488,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -786,8 +786,8 @@
     "CRM": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 0.5080844793227094,
-      "rs_z_long": 0.742581218896558,
+      "rs_z_short": 0.5080844593213775,
+      "rs_z_long": 0.7425811485377983,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -802,8 +802,8 @@
     "AVGO": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -1.265207513273367,
-      "rs_z_long": 0.19719138572951425,
+      "rs_z_short": -1.2652075927336792,
+      "rs_z_long": 0.1971913977093776,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -812,8 +812,8 @@
     "QCOM": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 4.452971161625301,
-      "rs_z_long": 3.5617081872569973,
+      "rs_z_short": 4.452971275726417,
+      "rs_z_long": 3.561707898280816,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -828,8 +828,8 @@
     "NFLX": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.5333072325918377,
-      "rs_z_long": 0.764021598779937,
+      "rs_z_short": -0.5333072435930654,
+      "rs_z_long": 0.7640216098124,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -838,8 +838,8 @@
     "AMD": {
       "as_of": "2026-05-22",
       "cell": "bull_hi",
-      "rs_z_short": 1.5203740231530725,
-      "rs_z_long": 2.875423687568008,
+      "rs_z_short": 1.5203739941446182,
+      "rs_z_long": 2.8754235858496324,
       "recommendation": {
         "structure": "short_put",
         "legs": [
@@ -854,8 +854,8 @@
     "COP": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.9082675178138833,
-      "rs_z_long": -0.0731101964775371,
+      "rs_z_short": -0.9082667650323816,
+      "rs_z_long": -0.0731102164843063,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -875,8 +875,8 @@
     "VZ": {
       "as_of": "2026-05-22",
       "cell": "neut_lo",
-      "rs_z_short": -0.21416473998220598,
-      "rs_z_long": -0.6668949590780541,
+      "rs_z_short": -0.21416571198226628,
+      "rs_z_long": -0.6668950350321533,
       "recommendation": {
         "structure": "no_trade",
         "legs": []
@@ -885,8 +885,8 @@
     "LIN": {
       "as_of": "2026-05-22",
       "cell": "neut_hi",
-      "rs_z_short": -0.3596004974652546,
-      "rs_z_long": -0.17324890838605453,
+      "rs_z_short": -0.35960049841049135,
+      "rs_z_long": -0.17324893437010164,
       "recommendation": {
         "structure": "wide_bull_put_credit_spread",
         "legs": [
@@ -904,5 +904,5 @@
       }
     }
   },
-  "iv_snapshot_coverage": "0/0"
+  "iv_snapshot_coverage": "50/50"
 }
